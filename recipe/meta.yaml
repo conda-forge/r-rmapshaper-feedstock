@@ -3,7 +3,7 @@
 
 package:
   name: r-rmapshaper
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6b500e971345d0bdb05bc85dfab3398696650f59f59f5f0b9c39034ab3a1a072
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
